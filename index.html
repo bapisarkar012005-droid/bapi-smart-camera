@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BAPI SMART CAMERA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <header class="header">
+            <h1>BAPI <span>SMART CAMERA</span></h1>
+            <p>AI SMART SECURITY CAMERA</p>
+        </header>
+
+        <main>
+
+            <section class="camera-section">
+                <div class="section-heading">
+                    <h2>LIVE CAMERA</h2>
+                    <span id="cameraStatus">OFFLINE</span>
+                </div>
+
+                <div class="camera-box">
+
+                    <video id="camera" autoplay playsinline muted></video>
+
+                    <div id="placeholder">
+                        <div class="camera-icon">📷</div>
+                        <p>Camera is not started</p>
+                    </div>
+
+                    <div class="scan-line"></div>
+
+                    <div class="camera-label">
+                        BAPI SMART CAMERA
+                    </div>
+
+                </div>
+
+                <div class="camera-buttons">
+                    <button id="startBtn">START CAMERA</button>
+                    <button id="stopBtn">STOP CAMERA</button>
+                </div>
+            </section>
+
+            <section class="detection-section">
+
+                <h2>AI DETECTION STATUS</h2>
+
+                <div class="detection-card">
+
+                    <div class="detection-icon">👤</div>
+
+                    <div class="detection-info">
+                        <h3>FACE DETECTION</h3>
+                        <p id="faceStatus">Waiting...</p>
+                    </div>
+
+                    <span id="faceBadge">●</span>
+
+                </div>
+
+                <div class="detection-card">
+
+                    <div class="detection-icon">👁️</div>
+
+                    <div class="detection-info">
+                        <h3>EYE DETECTION</h3>
+                        <p id="eyeStatus">Waiting...</p>
+                    </div>
+
+                    <span id="eyeBadge">●</span>
+
+                </div>
+
+                <div class="detection-card">
+
+                    <div class="detection-icon">📱</div>
+
+                    <div class="detection-info">
+                        <h3>PHONE DETECTION</h3>
+                        <p id="phoneStatus">Waiting...</p>
+                    </div>
+
+                    <span id="phoneBadge">●</span>
+
+                </div>
+
+            </section>
+
+        </main>
+
+        <footer class="footer">
+            <p>© 2026 BAPI SARKAR</p>
+            <p>BAPI SMART CAMERA</p>
+        </footer>
+
+    </div>
+
+    <!-- TensorFlow.js -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.22.0/dist/tf.min.js"></script>
+
+    <!-- COCO-SSD -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/coco-ssd@2.2.3/dist/coco-ssd.min.js"></script>
+
+    <!-- Main JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
